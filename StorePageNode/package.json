@@ -1,0 +1,21 @@
+{
+  "name": "storepagenode",
+  "version": "1.0.0",
+  "description": "Pruebas con Cypress y TypeScript",
+  "main": "index.js",
+  "scripts": {
+    "cypress:open": "cypress open",
+    "cypress:run": "cypress run",
+    "test": "cypress run"
+  },
+  "dependencies": {
+    "express": "^5.2.1"
+  },
+  "devDependencies": {
+    "cypress": "^13.6.0",
+    "typescript": "^5.3.3",
+    "ts-node": "^10.9.2",
+    "@types/node": "^20.11.0",
+    "@types/express": "^4.17.21"
+  }
+}
